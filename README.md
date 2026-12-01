@@ -71,11 +71,13 @@ El proyecto se desarrolla desde cero con el propósito de convertirse en una her
 ### 🎨 Frontend
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Lucide React](https://img.shields.io/badge/Lucide_React-F56565?logo=lucide&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-8-CA4245?logo=reactrouter&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
 
 - **React**: crea la parte visual e interactiva de la web: páginas, tarjetas de productos, botones, buscador y carrito.
+- **Lucide React**: biblioteca de iconos para React que utilizamos en elementos como la búsqueda, la cuenta de usuario y el carrito.
 - **React Router**: permite navegar entre secciones —inicio, catálogo, fichas de especies o carrito— sin recargar toda la página.
 - **Vite**: prepara el proyecto para trabajar de forma rápida durante el desarrollo y para publicarlo cuando esté terminado.
 - **CSS**: lenguaje que define la apariencia de la web: colores, espacios, tamaños y diseño adaptable a móvil, tableta y ordenador.
